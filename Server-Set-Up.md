@@ -10,4 +10,4 @@ get apache
 
 `sudo apt-get install apache2`
 
-cp files across to `/var/www/html`
+scp files across to `/var/www/html`
