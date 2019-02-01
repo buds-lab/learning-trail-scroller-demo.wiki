@@ -6,4 +6,4 @@ Welcome to the learning-trail-scroller-demo wiki!
 
 [[autoscroll]]
 
-[[server setup]]
+[[Server Set Up]]
