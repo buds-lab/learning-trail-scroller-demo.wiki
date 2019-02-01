@@ -2,13 +2,19 @@
 
 2. SHH into server, update and elevate privileges 
 
-`sudo apt-get update && sudo apt-get upgrade` in the server
+`chmod 400` your .pem key
+
+`ssh -i "learningtrail.pem" ubuntu@ec2-3-0-180-236.ap-southeast-1.compute.amazonaws.com`
+
+`sudo apt-get update && sudo apt-get upgrade`
 
 `sudo su`
 
 3. get apache
 
 `sudo apt-get install apache2`
+
+From now, there should be a default `index.html` from apache at your domain link. If not, then there is something wrong with the domain name, or the server. That index file is located at `/var/www/html`
 
 4. git clone repo into a directory of choice. `/var/www/html` is the default apache2 directory
 
