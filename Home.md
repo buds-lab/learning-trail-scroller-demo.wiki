@@ -1,6 +1,6 @@
 Welcome to the learning-trail-scroller-demo wiki!
 
-[[Setting Up]]
+[[Setting Up Locally]]
 
 [[Adding Images]]
 
