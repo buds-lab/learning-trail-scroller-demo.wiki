@@ -6,4 +6,4 @@ Welcome to the learning-trail-scroller-demo wiki!
 
 [[autoscroll]]
 
-[[Server Set Up]]
+[[Setting Up Simple E2C server with Apache2]]
