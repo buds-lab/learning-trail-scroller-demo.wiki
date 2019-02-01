@@ -5,3 +5,5 @@ Welcome to the learning-trail-scroller-demo wiki!
 [[Adding Images]]
 
 [[autoscroll]]
+
+[[server setup]]
