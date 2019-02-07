@@ -1,3 +1,21 @@
+## Updating Existing Server
+
+1. SHH into server, update and elevate privileges 
+
+`chmod 400` your .pem key
+
+`ssh -i "learningtrail.pem" ubuntu@ec2-3-0-180-236.ap-southeast-1.compute.amazonaws.com`
+
+`sudo su` to get admin privilages
+
+2. navigate to `/var/www/html`
+
+Then navigate to the scroller app (i forgot the exact name so update this wiki when you know)
+
+3. Run `git pull`. This will pull the latest master branch
+
+
+## Setting Up Server
 1. Set up a basic e2c instance on AWS
 
 2. SHH into server, update and elevate privileges 
