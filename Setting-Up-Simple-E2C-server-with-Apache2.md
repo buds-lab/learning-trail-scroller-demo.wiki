@@ -8,11 +8,15 @@
 
 `sudo su` to get admin privilages
 
-2. navigate to `/var/www/html`
+2. navigate to the git folder where this demo is
+
+First go to  `/var/www/html`
 
 Then navigate to the scroller app (i forgot the exact name so update this wiki when you know)
 
-3. Run `git pull`. This will pull the latest master branch
+3. Run `git pull`. 
+
+This will pull the latest master branch. Everything should already be updated
 
 
 ## Setting Up Server
